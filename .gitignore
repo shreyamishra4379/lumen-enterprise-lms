@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+.env.*
+
+# Logs
+*.log
+npm-debug.log*
+
+# Build files
+dist/
+build/
+
+# Upload files
+uploads/
+
+# Database
+*.db
+*.sqlite
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Backup files
+backup/
+dump/
+
+# Temporary files
+temp/
+.tmp/
+
+# Environment examples
+!.env.example
