@@ -57,8 +57,4 @@ This folder combines the AI-generated React UI with the Express/MongoDB backend.
    npm run dev
    ```
 
-Open the frontend dev URL and sign in with:
-
-- Student: `liam@lms.edu`
-- Teacher: `elena@lms.edu`
-- Password for both: `Password123!`
+Open the frontend dev URL and sign in..
